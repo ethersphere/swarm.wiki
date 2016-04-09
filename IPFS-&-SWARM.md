@@ -4,74 +4,63 @@ also here https://github.com/ethereum/go-ethereum/wiki/IPFS-&-SWARM
 
 The question about the similarities/differences between Ethereum's swarm and IPFS and their future plans including 
 various levels of collaboration comes up very regularly. I will try to do justice to this great interest by giving
-a rather detailed answer (I imagine with time writing this up in even more technical detail using my scattered 
-unedited notes).
+a rather detailed answer (This article will be heavily edited and provide even more technical detail over time as I make more use of my scattered unedited notes).
 
-**Disclaimer**: being the main author of swarm, this note is inevitably *biased*. 
-hopefully not so much in valuation, but certainly in representation. Also this reflects my 
-my understanding of IPFS, which is incomplete or may well be incorrect
+**Disclaimer**: As I am the main author of swarm this document is written from my personal perspective and is thus inevitably biased from my point of view. It is a reflection of my understanding of IPFS, which is incomplete or possibly incorrect and subject to change in the future.
 
 **tl;dr**
  Swarm and IPFS 
- * are "same same but different" - the big picture and high level vision connects the two projects under various banners 
-   of the next webz 
- * the 2 projects are close allies and open to collaboration both on technical and marketing fronts
- * In order to push our highly overlapping agenda, and most effectively benefit from each other's resources, 
-   various degrees of integration of the actual technologies are proposed 
+ * The two projects can be classified as the "same but different" - the big picture perspective and high level vision connects the two projects under various banners of the next webz. 
+ * The 2 projects are close allies and very open to collaboration on both technical and marketing fronts.
+ * In order to push the highly overlapping agenda of both projects, and to most effectively benefit from both projects resources, various degrees of integration of the actual technologies are proposed. 
 
-in this note, after summarising the strikingly aligned motivational context and high-level similarities between 
-the two projects, I turn to discussing the differences covering organisational, ideological and technological aspects.
-Finally, I propose multiple potential avenues for collaboration and technology integration spelling out pros and cons of each.
+Within this document, after summarizing the strikingly aligned motivational context and high-level similarities between the two projects, I will discuss the differences with regards to organizational, ideological and technological aspects of both projects. Finally, I will propose multiple potential avenues for collaboration and technology integration spelling out pros and cons of each project.
 
-## similarities
+## Similarities
 
-**tl;dr** swarm and IPFS both offer comprehensive solutions for efficient decentralised storage layer for the next generation internet.
-both high level goals and technology used are very similar.
+**tl;dr** 
+ Swarm and IPFS both offer comprehensive solutions for an efficient decentralized storage layer for the future of the next generation internet. Both high level goals and technology used are very similar.
+Both swarm and IPFS systems aspire to provide:
 
-Both swarm and IPFS systems aspire to provide 
-* a generic decentralised distributed storage solution
-* content delivery protocol
+ * A generic decentralized distributed storage solution.
+ * Content delivery protocol.
 
-This is carried out by creating a network of cooperating nodes each running a client conforming to a rigorously defined
-communication protocol for storage and retrieval of arbitrary content.
-Leveraging individual participant's surplus storage and bandwidth, the network nodes collectively provide 
-a serverless hosting platform.
 
-both projects
+This is carried out by creating a network of cooperating nodes each running a client conforming to a rigorously defined communication protocol used for storage and retrieval of arbitrary content. Leveraging individual participant's surplus storage and bandwidth, the network nodes collectively provide a serverless hosting platform
 
-* aspire to offer a layer of (monetary) incentivisation for participating nodes to encourage 
-  healthy operations and/or insurance/reassurance :) to users as well as compensation for resource use.
-* use some sort of block storage model where larger documents are chopped up and the pieces can fetch parallelly
-* provide integrity protection by content addressing (also for encrypted partial content)
-* both offer url schemes and decentralised domain name resolution 
-* transparent and efficient mapping of file system directories to sets of storage objects
+Both projects:
+
+* Aspire to offer a layer of (monetary) incentivization for participating nodes to encourage healthy operations and/or insurance/reassurance :) to users as well as to provide compensation for resource use.
+* Use some sort of block storage model where larger documents are chopped up and the pieces can be fetched in parallel.
+* Provide integrity protection by content addressing (also for encrypted partial content).
+* Both projects offer URL schemes and decentralized domain name resolution.
+* Transparent and efficient mapping of file system directories to sets of storage objects.
 
 As a result both are in principle ideally suited for replacing the data layer of the current broken internet 
-and serve as storage layers for the web3 vision (alongside other kin ventures, notably zeronet, Maidsafe, i2p, storj, etc.)
-with the usual must-have properties of distributed document storage 
+and serve as storage layers for the web3 vision (alongside other kin ventures, notably zeronet, Maidsafe, i2p, storj, etc.) with the usual must-have properties of distributed document storage. 
 
-* low-latency retrieval
-* efficient auto-scaling (content caching)
-* reliable, fault-tolerant operation, resistent to node's disconnections, intermittent availability
-* zero-downtime
-* censorship-resistant
-* potentially permanent versioned archive of content
+* Low-latency retrieval.
+* Efficient auto-scaling (content caching).
+* Reliable, fault-tolerant operation, resistant to node's disconnections, intermittent availability.
+* Zero-downtime.
+* Censorship-resistant.
+* Potentially permanent versioned archive of content.
 
 ## Differences 
 
 **tl;dr**
-Subtle but important differences in their design will likely keep the two projects steady and separate on their own track. 
+Subtle but important differences in both projects design will likely keep the two projects steady and separate on their own relative tracks. Since the big picture and the high level solution are so magically aligned, the differences can be found elsewhere. I will group them under:
+ 
+(A) Development status/popularity/user base.
+(B) Philosophical/ethical/political. 
+(C) Lower-level technicalities.
 
-Since the big picture and the high level solution are so magically aligned, the differences are elsewhere. 
-I group them under (A) development status/popularity/user base (B) philosophical/ethical/political 
-(C) lower-level technicalities.
 
-### (A) status
+### (A) Status
 
-**tl;dr**: IPFS is quite a bit ahead in code maturity, scaling, adoption, community engagement and dedicated developers. 
-Yet swarm's place in the ethereum ecosystem translates to inherent infrastructural advantage. 
+**tl;dr**: IPFS is much further along in code maturity, scaling, adoption, community engagement and interaction with a dedicated developer community. Yet swarm's place in the Ethereum ecosystem translates to inherent infrastructural advantage. 
 
-Advice: if you need a reliable near production-level distributed CDN NOW, choose IPFS and run.
+Advice: if you need a reliable near production-level distributed CDN NOW, choose IPFS and run it as it is more mature at this time.
 
 * both IPFS and swarm are fully open source and the reference implementations are written in the Go language (swarm has an outdated java version, IPFS has javasctipt)
 * both IPFS and swarm are alpha software before their production release
@@ -83,7 +72,7 @@ Advice: if you need a reliable near production-level distributed CDN NOW, choose
 * swarm benefits from strong synergy with ethereum, its ever more successful ecosystem, live network of users and its organisational background in the form of reliable continued funding from the non-profit foundation. IPFS also has reliable funding sources and also used and supported by members of the ethereum commnity.
 
 Despite strong voices from the community disapproving of reinventing the wheel, swarm as
-a comprenensive in-house solution suffered and survived the toughest of times: the austerity measures of last autumn due to the financial difficulties of the foundation slowed the development. The current favourable circumstances make our original vision realistic once again and development has seen a new surge likely further testified by expanding the dev team. 
+a comprehensive in-house solution suffered and survived the toughest of times: the austerity measures of last autumn due to the financial difficulties of the foundation slowed the development. The current favourable circumstances make our original vision realistic once again and development has seen a new surge likely further testified by expanding the dev team. 
 Admittedly biased, but i am convinced that building our own hand taylored system is a winning ticket
 to enable such a pivotal component of web3 to quickly and flexibly adapt and coevolve with Ethereum (EVM), 
 its governance and funding aligned with that of Ethereum.
