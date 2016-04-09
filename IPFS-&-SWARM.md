@@ -119,7 +119,7 @@ source-filtering though using these is entirely voluntary.
 ### (C) technicalities
 
 **tl;dr**:
-* swarm's core storage component as an immutable content addressed chunkstore rather than a generic DHT. 
+* swarm's core storage component as an immutable content addressed chunkstore rather than a generic DHT (distributed hash table). 
 * the two systems use different network communications layer and peer management protocol 
 * swarm has deep integration with the Ethereum blockchain and the incentive system benefits from 
   both smart contracts as well as the semi-stable peerpool. Filecoin, a planned incentivised network over IPFS aims to use its altcoin blockchain, with proof of retrievability as part of mining. The consequences of these choices are far reaching.
