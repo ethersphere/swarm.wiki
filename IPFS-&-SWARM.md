@@ -170,16 +170,16 @@ Such a system has inherent limitations: IPFS can only implement positive incenti
 Swarm exploits the full capabilities of smart contracts to handle registered nodes with deposit to stake. This allows for 
 punative measures as deterrents. Swarm provides a scheme to track responsibilities making storers individually accountable for particular content. 
 
-IPFS has no guarantee for storage, while swarm enforces content agnostic behaviour as well as offers content-specific 
-levels of security flexibly adjustable by the users. Juan commented here that they have been adding something this to filecoin which will also have a smart-contract blockchain, but these are as yet unpublished ideas and plans.
+IPFS has no guarantee of storage, while swarm enforces content-agnostic behaviour and offers content-specific 
+levels of security flexibly adjustable by the users. Juan commented here that they have been adding something this to Filecoin which will also have a smart-contract blockchain, but these are as yet unpublished ideas and plans.
 
-Swarm will implement efficient automated collective auditing of rarely accessed content off chain with last resort 
+Swarm will implement efficient automated collective auditing of rarely-accessed content off chain with last-resort 
 litigation on the blockchain as part of content insurance (a crucial feature). 
 Using a pairwise accounting protocol and delayed micropayments off-chain swarm offers
 substantial savings on transaction costs while maintaining security. IPFS+filecoin's reliance on competitive proof 
-of custody mining means excessive use of blockchain and inherently redundant use of resources for normal operation.
+of custody mining means excessive use of the blockchain and an inherently redundant use of resources for normal operation.
 
-With pairwise accounting and delayed payments and collective audits both offchain, swarm relies a lot less heavily 
+With pairwise accounting, delayed payments, and collective audits all off-chain, swarm relies a lot less heavily 
 on the blockchain restricting its use only to registration and last-resort litigation.
 
 #### Manifests
@@ -208,17 +208,16 @@ it very unlikely the two projects become one any time soon.
 
 ### Integration of IPFS into swarm 
 
-After a lot of thinking and going through IPFS docs and code i felt like commiting to some level of integraion. 
-What follows is a preliminary list of various - admittedly rather speculative - approches.
+After a lot of thinking and going through IPFS docs and code i felt like committing to some level of integration. 
+What follows is a preliminary list of various - admittedly rather speculative - approaches.
 
 * implement the IPFS plugin into swarm as an implementation of the cloud store abstraction of its network protocol
   * Pros:
      * implementing this requires the least development effort 
-     * As i see now, this approach would even make the swarm incetive system to drive IPFS nodes.
-     * This approach is promising ways to test the correctness and benchmark the efficiency of the two systems 
+     * As I see now, this approach would allow the swarm incentive system to drive IPFS nodes.
+     * This approach promises ways to test the correctness and benchmark the efficiency of the two systems 
   * Cons: 
-     * unclear if the swarm chunk-based storage enforced on IPFS style routing and retrieval would have any 
-  performance gain
+     * unclear if the swarm chunk-based storage enforced on IPFS style routing and retrieval would have any performance gain
      * unclear if an ethereum-based incentive on top of IPFS would impact the IPFS user base etc.
      * unclear if using IPFS libp2p (alongside devp2p) adds security risk and or 
        makes network traffic monitoring/load balancing harder
@@ -248,27 +247,27 @@ What follows is a preliminary list of various - admittedly rather speculative - 
   * Cons:
     * real benefits unclear
     
-* Mounting IPFS over the transport layer (RLPx) of devp2p - This has been suggested to me very recently by Juan and have not fully captured/investigated the prerequisited or consequences of this
+* Mounting IPFS over the transport layer (RLPx) of devp2p - This has been suggested to me very recently by Juan and we have not fully captured and investigated the prerequisites or consequences of this
   * Pros:
     * IPFS could potentially be used in all its glory
     * the devp2p integrity would be preserved
   * Cons:
     * ?? 
 
-* Cross-semination of ideas and snatching code: 
-  With all the above stronger forms of collaboration failing, i still see possible synergetic effect 
-  mutually benefitting the two projects 
-  * go implemention allows quick adaptation of relevant ideas now and in the future without pushing for strings attached
+* Cross-polination of ideas and snatching code: 
+  With all the above stronger forms of collaboration failing, I still see a possible synergistic effect 
+  mutually benefiting the two projects 
+  * go implementation allows quick adoption of relevant ideas now and in the future without pushing for strings attached
   * both IPFS and Ethereum being quite sexy projects, they strengthen each other's PR and increase the chances of success
-  * given the incredible traction and rate of innovation in the cryto 2.0 / web3 space, it is highly likely that some 
+  * given the incredible traction and rate of innovation in the crypto 2.0 / web3 space, it is highly likely that some 
     of my proposals above will change and new opportunities present themselves. 
   
   All in all there is a solid basis to continue being friends and use each other's resources in whatever (morally sound) 
-  way to promote the shared objective of a free, private, resource-efficient serverless webz.
+  way to promote the shared objective of a free, private, resource-efficient serverless web.
 
- Next step April 27-28 Berlin IPFS-Swarm synergistic entanglement & interplanetary crosspolination 
+ Next step April 27-28 Berlin IPFS-Swarm synergistic entanglement & interplanetary cross-pollination 
  
-All the opinions and mistakes are mine only and i welcome feedback.
+All the opinions and mistakes are mine only and I welcome feedback.
 
 # Resources
 
