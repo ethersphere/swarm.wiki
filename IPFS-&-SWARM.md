@@ -10,7 +10,7 @@ a rather detailed answer (This article will be heavily edited and provide even m
 
 **tl;dr**
  Swarm and IPFS 
- * The two projects can be classified as the "same but different" - the big picture perspective and high level vision connects the two projects under various banners of the next webz. 
+ * The two projects can be classified as the "same, same but different" - the big picture perspective and high level vision connects the two projects under various banners of the next webz. 
  * The 2 projects are close allies and very open to collaboration on both technical and marketing fronts.
  * In order to push the highly overlapping agenda of both projects, and to most effectively benefit from both projects resources, various degrees of integration of the actual technologies are proposed. 
 
@@ -64,23 +64,23 @@ Advice: if you need a reliable near production-level distributed CDN NOW, choose
 
 * both IPFS and swarm are fully open source and the reference implementations are written in the Go language (swarm has an outdated java version, IPFS has javasctipt)
 * both IPFS and swarm are alpha software before their production release
-* IPFS has been proven to scale quite reasonably, swarm is just starting to be tested on larger scale (though swarm is built on top of devp2p, the ethereum p2p networking layer which itself barely need testing)
+* IPFS has been proven to scale quite reasonably, swarm is just starting to be tested on larger scale (though swarm is built on top of devp2p, the Ethereum p2p networking layer which itself barely need testing)
 * IPFS has had the product open for longer, and recruited a decent userbase, Swarm has not really come out yet, the POC release series just started this year
 * IPFS has a lot of material out, videos, good docs, papers. Swarm has 2 devcontalks, scattered docs and 2 papers (first 2 in the ethersphere orange paper series) about the incentives to be published mid April! And a swarm guide is in the making
-* IPFS has a working network (no incentivisation), Swarm just recently launched the first stage of developer testnet (soon to be public)
+* IPFS has a working network (no incentivization), Swarm just recently launched the first stage of developer testnet (soon to be public)
 * IPFS already serves as a working solution for real-world businesses and is supported by an enthusiastic user-base
-* swarm benefits from strong synergy with ethereum, its ever more successful ecosystem, live network of users and its organisational background in the form of reliable continued funding from the non-profit foundation. IPFS also has reliable funding sources and also used and supported by members of the ethereum commnity.
+* swarm benefits from strong synergy with Ethereum, its ever more successful ecosystem, live network of users and its organisational background in the form of reliable continued funding from the non-profit foundation. IPFS also has reliable funding sources and also used and supported by members of the Ethereum community.
 
 Despite strong voices from the community disapproving of reinventing the wheel, swarm as
 a comprehensive in-house solution suffered and survived the toughest of times: the austerity measures of last autumn due to the financial difficulties of the foundation slowed the development. The current favourable circumstances make our original vision realistic once again and development has seen a new surge likely further testified by expanding the dev team. 
-Admittedly biased, but i am convinced that building our own hand taylored system is a winning ticket
-to enable such a pivotal component of web3 to quickly and flexibly adapt and coevolve with Ethereum (EVM), 
+Admittedly biased, I am convinced that building our own hand tailored system is a winning ticket
+to enable such a pivotal component of web3 to quickly and flexibly adapt and co-evolve with Ethereum (EVM), 
 its governance and funding aligned with that of Ethereum.
 
 It is crucial that swarm's privileged infrastructural/organisational status  should not be by itself the deciding factor 
 in the predominant adoption among available alternatives when web3 comes to the masses. 
 My intention is that users' choice be based on inherent merits of the particular technology and that 
-the selection is not unduely restricted by arbitrary choices/limitations of ethereum 
+the selection is not unduly restricted by arbitrary choices/limitations of Ethereum 
 (e.g., use of devp2p network layer, see below). 
 
 Conversely, by bringing more and more discussions about our roadmap to the public, we aspire to counterbalance IPFS's 
@@ -95,22 +95,22 @@ the evaluation.
 
 **Advice** if you have at most moderate concern for censorship or live in areas of the world where the cartels 
 of information copyrighting or advocates of restricted freedom of information have the resources to come after you, 
-you better off chosing IPFS. If the cause of total transparency and unimpeded support for freedom of information is
+you better off choosing IPFS. If the cause of total transparency and unimpeded support for freedom of information is
 important to you (be it on moral or opportunistic grounds), then consider supporting swarm. 
 
-**Advice** if you are in no way married to ethereum blockchain or commited to uniformly incentivised and insured storage, 
+**Advice** if you are in no way married to Ethereum blockchain or committed to uniformly incentivised and insured storage, 
 you may not find the swarm's offering distinctly superior to IPFS or other existing alternatives.
 
-Swarm is very specifically meant to be part of the ethereum ecosystem. From the outset, it was always conceived of as 
+Swarm is very specifically meant to be part of the Ethereum ecosystem. From the outset, it was always conceived of as 
 one of the three pillars of the next webz, and alongside Ethereum and Whisper define the holy trinity of web3 components.
 Its development is guided and inspired by Ethereum's needs (most importantly the need of hosting dapps, 
-contract source/metadata and the blockchain/state/etc). It is developed in the context of ethereum's capabilities 
+contract source/metadata and the blockchain/state/etc). It is developed in the context of Ethereum's capabilities 
 (including potential limitations) and as long as funded by the foundation is guaranteed to cater for 
-specific uses arising in the ethereum ecosystem.
+specific uses arising in the Ethereum ecosystem.
 
 Meanwhile IPFS is a unifying solution catering for integrating many existing protocols.
 
-Swarm has a very strong anticensorship stance. It incentivises content agnostic collective storage 
+Swarm has a very strong anti-censorship stance. It incentivizes content agnostic collective storage 
 (block propagation/distribution scheme). 
 Implements plausible deniability with implausible accountability through double masking (not currently done). 
 IPFS believes that wider adoption warrants compromising on censorship by providing tools for blacklisting, 
