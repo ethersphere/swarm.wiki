@@ -312,4 +312,4 @@ http://ethereum.stackexchange.com/questions/2138/what-is-the-difference-between-
 
 * [@ethershere on twitter](https://twitter.com/ethersphere)
 * [gitter swarm room](https://gitter.im/ethereum/swarm) 
-* [swarm on swarm: bzz://swarm](http://52.70.20.40:32200/bzz:/swarm) public gateway (thanks to  @TerekJudi|@uwaterloo) once testnet is public
+* [swarm on swarm: bzz://swarm](http://swarm-gateways.net/bzz:/swarm/) public gateway (thanks to  @TerekJudi|@uwaterloo) once testnet is public
