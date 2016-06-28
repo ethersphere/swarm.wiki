@@ -95,7 +95,7 @@ the evaluation.
 
 **Advice** if you have at most moderate concern for censorship or live in areas of the world where the cartels 
 of information copyrighting or advocates of restricted freedom of information have the resources to come after you, 
-you better off choosing IPFS. If the cause of total transparency and unimpeded support for freedom of information is
+you're better off choosing IPFS. If the cause of total transparency and unimpeded support for freedom of information is
 important to you (be it on moral or opportunistic grounds), then consider supporting swarm. 
 
 **Advice** if you are in no way married to Ethereum blockchain or committed to uniformly incentivised and insured storage, 
