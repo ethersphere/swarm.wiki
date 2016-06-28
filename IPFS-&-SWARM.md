@@ -62,7 +62,7 @@ Subtle but important differences in both projects design will likely keep the tw
 
 Advice: if you need a reliable near production-level distributed CDN NOW, choose IPFS and run it as it is more mature at this time.
 
-* both IPFS and swarm are fully open source and the reference implementations are written in the Go language (swarm has an outdated java version, IPFS has javasctipt)
+* both IPFS and swarm are fully open source and the reference implementations are written in the Go language (swarm has an outdated java version, IPFS has javascript)
 * both IPFS and swarm are alpha software before their production release
 * IPFS has been proven to scale quite reasonably, swarm is just starting to be tested on larger scale (though swarm is built on top of devp2p, the Ethereum p2p networking layer which itself barely need testing)
 * IPFS has had the product open for longer, and recruited a decent userbase, Swarm has not really come out yet, the POC release series just started this year
