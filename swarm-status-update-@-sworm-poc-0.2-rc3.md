@@ -17,7 +17,7 @@ We would like to thank the community for their continued support in our vision. 
 
 The latest sprint identified and fixed various inefficiencies, edge-cases, and well... blatant bugs (in the chunker, uploader, connection manager as well as syncronisation). Some of these fixes just cover up the need for complete refactoring which is subsumed under the core tracks of our [tentative roadmap](https://github.com/ethereum/go-ethereum/wiki/swarm-roadmap). 
 
-We are currently at sworm POC 0.2 rc3. In this context of prealpha software 'rc' is more adequately read as 'rewritten codebase' :)
+We are currently at swarm POC 0.2 rc3. In this context of prealpha software 'rc' is more adequately read as 'rewritten codebase' :)
 This releasoid is an important milestone in the life of the project as it runs the first (meant-to-be)reliable fully featured MVP on an actual testnet. [Install instructions](https://gist.github.com/zelig/ebe6b907d6483ef69d19). 
 
 ### Network testing and the testnet.
