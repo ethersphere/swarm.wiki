@@ -1,4 +1,3 @@
-# Swarm status update @ sworm poc 0.2 rc3 
 
 Following up on [the initial POC 0.2 announcement](https://github.com/ethersphere/go-ethereum/wiki/sworm---swarm-poc-0.2), status update on swarm is long overdue.
 
