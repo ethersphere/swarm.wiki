@@ -91,7 +91,7 @@ the evaluation.
 
 **tl;dr**: no critical mismatch but different enough to predict and justify parallel evolution of the 2 projects.
 
-**Advice** In many plaes of the world the cartels 
+**Advice** In many places of the world the cartels 
 of information copyrighting or advocates of restricted freedom of information have the resources to come after you. If the cause of total transparency and unimpeded support for freedom of information is
 important to you (be it on moral or opportunistic grounds), consider supporting swarm. 
 
