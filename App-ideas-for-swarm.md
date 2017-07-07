@@ -5,4 +5,4 @@ This page is just a list of app ideas proposals to be implemented and run in swa
 * jsfiddle
 * swarmbox (dropbox p2p alternative)
 * video conferencing
-* git on swarm
+* git on swarm (mango*)
