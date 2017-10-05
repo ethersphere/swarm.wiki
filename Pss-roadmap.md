@@ -1,6 +1,6 @@
 # PSS roadmap
 
-## remaining for POC3
+## remaining work for POC3
 
 * successful inproc node tests
 * exhaustive handshake tests
@@ -8,6 +8,14 @@
 * tutorials
 
 ## feature set
+
+Feature set for imminent development. 
+
+Dependencies:
+* `sw3` = swap, swear, swindle
+* `kad` = kademlia
+* `rup` = resource updates
+* `sim` = simulation framework
 
 | description                 |sw3|pot|kad|rup|sim|target|
 |-----------------------------|---|---|---|---|---|------|
@@ -24,6 +32,10 @@
 
 ## reference implementations
 
+`pss` is at this stage best proven with concrete implementations that make use of the functionality, and expose shortcomings and weaknesses. 
+
+This section should describe projects for which a satisfying feature set can be completed within a relatively short-term development period.
+
 | Description                   |prt|hsh|clt|mbx|
 |-------------------------------|---|---|---|---|
 | Mainframe (chatroom)          |   |   |   | X |
@@ -34,13 +46,17 @@
 
 ## future concepts
 
-| Descirption                   |   |   |   |   |
-|-------------------------------|---|---|---|---|
-| certified delivery            |   |   |   |   | 
-| guaranteed delivery           |   |   |   |   |
-| aggregation                   |   |   |   |   |
-| resource updates              |   |   |   |   |
-| crash proofs                  |   |   |   |   |
-| pot db protocols              |   |   |   |   |
+This section outline high-level functionality to be supported by pss on the longer term.
+
+TODO: elaborate topics
+
+| Description                   |
+|-------------------------------|
+| certified delivery            | 
+| guaranteed delivery           |
+| aggregation                   |
+| resource updates              |
+| crash proofs                  |
+| pot db protocols              |
 
 [1]: https://github.com/ethereum/EIPs/issues/725
