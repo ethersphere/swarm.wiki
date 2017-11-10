@@ -24,7 +24,7 @@ apart from getting all PRs towards ethereum:master merged, we have a bunch of br
 				
 * ethersphere:swarm-network-rewrite				
 
-* ethersphere:pss-networktest				
+* ethersphere:pss				
 
 * ethersphere:p2p-simulations				
 
