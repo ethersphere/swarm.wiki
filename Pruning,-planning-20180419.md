@@ -26,6 +26,6 @@ Instead, we keep three limitation parameters:
 - connMaxSize
     will reject any connection (not start up any protocols)
 
-The minBinSize should be a constant number across all bins.
+The minBinSize should be a constant number across all bins. Together with `minProxBinSize` (the required minimum cardinality of the fully connected nearest neighbourhood), it should be set so that `minBinSize < 2^(depth-bin)`.
 
-The *MaxSize paramters should depend on the bin. One suggestion for the `pruneMaxSize` is `2^(depth-bin)`, but not less than `minBinsize*2`, or at least some size dependent on network size heuristics that makes sure that the node can cater for an expected number of connections under normal operation (this needs elaboration).
+The `connMaxSize` parameter should depend on network resources, while `prumeMaxSize` should take network size heuristics that makes sure that the node can cater for an expected number of connections under normal operation (this needs elaboration). For instance, `pruneMaxSize_i > 2*minBinSize_i` and `pruneMaxSize_i > 2*minBinSize` 
