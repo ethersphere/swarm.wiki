@@ -6,7 +6,7 @@ However, get the code from our `ethersphere` fork, and checkout the `swarm-netwo
 ```
 git clone https://github.com/ethersphere/go-ethereum
 cd go-ethereum
-git checkout master
+git checkout swarm-network-rewrite
 ```
 
 Otherwise just follow the guide and install `swarm` and `geth`
