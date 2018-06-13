@@ -1,6 +1,6 @@
 ## Install Swarm with the new experimental network code
 
-Follow the installation instructions from the Swarm user manual: http://swarm-docs.s3-eu-west-1.amazonaws.com/installation.html to set up the go environment.
+Follow the installation instructions from the Swarm user manual: http://swarm-guide.readthedocs.io/en/docs-overhaul/installation.html to set up the go environment.
 
 However, get the code from our `ethersphere` fork, and checkout the `swarm-network-rewrite` branch:
 ```
@@ -13,7 +13,7 @@ Otherwise just follow the guide and install `swarm` and `geth`
 
 ## Connect to the Swarm open test cluster
 
-Follow the instructions again from the swarm user manual (http://swarm-docs.s3-eu-west-1.amazonaws.com/gettingstarted.html), but launch swarm with the following command:
+Follow the instructions again from the swarm user manual (http://swarm-guide.readthedocs.io/en/docs-overhaul/gettingstarted.html), but launch swarm with the following command:
 
 ```
 swarm --bzzaccount $BZZKEY --debug --bootnodes enode://867ba5f6ac80bec876454caa80c3d5b64579828bd434a972bd8155060cac36226ba6e4599d955591ebdd1b2670da13cbaba3878928f3cd23c55a4e469a927870@13.79.37.4:30399 --password path/to/password --verbosity 4 
