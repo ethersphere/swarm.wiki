@@ -23,3 +23,5 @@ As part of our efforts to minimise long-running feature branches that diverge fr
 # Access Control
 * `master` is a protected branch: only @gbalint, @zelig and @nonsense have access to push to `master`
 * `develop` is a protected branch and cannot be force-pushed into
+
+# Comments
