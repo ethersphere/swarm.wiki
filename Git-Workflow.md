@@ -25,3 +25,6 @@ As part of our efforts to minimise long-running feature branches that diverge fr
 * `develop` is a protected branch and cannot be force-pushed into
 
 # Comments
+
+* Balint: "Do not squash when merging into ethereum/go-ethereum/master, so that contributors get credited accordingly with their contributions on the main Ethereum repository (if the flow is implemented correctly, we should end up with one commit per one feature branch per contributor)" This is against the workflow in go-ethereum, PR-s are squashed and merged. But the submitter of the PR will be the author of the commit AFAIK, so in this sense contribution will be credited.
+* Balint: What do we do if contributors submit PR-s directly to `ethereum/master`?
