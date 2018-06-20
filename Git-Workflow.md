@@ -17,7 +17,8 @@ Merging Guidelines:
 * No rebasing, no force-push, no squash except for merging PRs
 * Pull `ethereum/go-ethereum/master@HEAD` every 1 week and push into `master` _with a merge commit_ 
 * Pull `master` into `develop` _with a merge commit_
-* Open a weekly/bi-weekly PR against the main `go-ethereum` repository with the relevant change-log. Do not squash when merging into `ethereum/go-ethereum/master`, so that contributors get credited accordingly with their contributions on the main Ethereum repository (if the flow is implemented correctly, we should end up with one commit per one feature branch per contributor)
+* Open a weekly/bi-weekly PR from `ethersphere/go-ethereum/develop` into `ethereum/go-ethereum/master` repository with the relevant change-log
+* Do not squash when merging into `ethereum/go-ethereum/master`, so that contributors get credited accordingly with their contributions on the main Ethereum repository (if the flow is implemented correctly, we should end up with one commit per one feature branch per contributor)
 
 # Access Control
 * `master` is a protected branch: only @gbalint, @zelig and @nonsense have access to push to `master`
