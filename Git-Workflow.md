@@ -13,7 +13,7 @@ As part of our efforts to minimise long-running feature branches that diverge fr
 * All PRs **must** be submitted against the `develop` branch
 * All PRs **must** be squashed
 
-Merging Guidelines:
+# Merging Guidelines:
 * No rebasing, no force-push, no squash except for merging PRs
 * Pull `ethereum/go-ethereum/master@HEAD` every 1 week and push into `master` _with a merge commit_ 
 * Pull `master` into `develop` _with a merge commit_
