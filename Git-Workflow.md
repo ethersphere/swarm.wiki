@@ -1,0 +1,24 @@
+As part of our efforts to minimise long-running feature branches that diverge from `master` on `ethereum/go-ethereum` repository, we implement the following GitHub flow:
+
+# Main Ethersphere Branches
+
+* `ethersphere/go-ethereum/master` - tracks `ethereum/go-ethereum/master`
+* `ethersphere/go-ethereum/develop` - our main development branch, tracks `ethersphere/go-ethereum/master`
+
+# Branching Guidelines
+* All feature branches **must** branch out of `develop`
+* All feature branches **must** be merged into `develop`
+
+# PR Guidelines
+* All PRs **must** be submitted against the `develop` branch
+* All PRs **must** be squashed
+
+Merging Guidelines:
+* No rebasing, no force-push, no squash except for merging PRs
+* Pull `ethereum/go-ethereum/master@HEAD` every 1 week and push into `master` _with a merge commit_ 
+* Pull `master` into `develop` _with a merge commit_
+* Open a weekly/bi-weekly PR against the main `go-ethereum` repository with the relevant change-log. Do not squash when merging into `ethereum/go-ethereum/master`, so that contributors get credited accordingly with their contributions on the main Ethereum repository (if the flow is implemented correctly, we should end up with one commit per one feature branch per contributor)
+
+# Access Control
+* `master` is a protected branch: only @gbalint, @zelig and @nonsense have access to push to `master`
+* `develop` is a protected branch and cannot be force-pushed into
