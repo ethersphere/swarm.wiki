@@ -11,13 +11,16 @@ git checkout swarm-network-rewrite
 
 Otherwise just follow the guide and install `swarm` and `geth`
 
-## Connect to the Swarm open test cluster
+## Connect to the Swarm cluster
 
 Follow the instructions again from the swarm user manual (http://swarm-guide.readthedocs.io/en/docs-overhaul/gettingstarted.html), but launch swarm with the following command:
 
 ```
-swarm --bzzaccount $BZZKEY --debug --bootnodes enode://867ba5f6ac80bec876454caa80c3d5b64579828bd434a972bd8155060cac36226ba6e4599d955591ebdd1b2670da13cbaba3878928f3cd23c55a4e469a927870@13.79.37.4:30399 --password path/to/password --verbosity 4 
+swarm --bzzaccount $BZZKEY --debug --bootnodes enode://e5c6f9215c919a5450a7b8c14c22535607b69f2c8e1e7f6f430cb25d7a2c27cd1df4c4f18ad7c1d7e5162e271ffcd3f20b1a1467fb6e790e7d727f3b2193de97@52.232.7.187:30399 --password path/to/password --verbosity 4 
 ```
+
+You can choose a bootnode freely from this list:
+https://gist.github.com/homotopycolimit/db446fa3269a199762e67b2ca037dbeb
 
 ## Public gateway
 
