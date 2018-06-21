@@ -26,5 +26,5 @@ As part of our efforts to minimise long-running feature branches that diverge fr
 
 # Comments
 
-* Balint: "Do not squash when merging into ethereum/go-ethereum/master, so that contributors get credited accordingly with their contributions on the main Ethereum repository (if the flow is implemented correctly, we should end up with one commit per one feature branch per contributor)" This is against the workflow in go-ethereum, PR-s are squashed and merged. But the submitter of the PR will be the author of the commit AFAIK, so in this sense contribution will be credited.
-* Balint: What do we do if contributors submit PR-s directly to `ethereum/master`?
+* Balint: "Do not squash when merging into ethereum/go-ethereum/master, so that contributors get credited accordingly with their contributions on the main Ethereum repository (if the flow is implemented correctly, we should end up with one commit per one feature branch per contributor)" This is against the workflow in go-ethereum, PR-s are squashed and merged. But the submitter of the PR will be the author of the commit AFAIK, so in this sense contribution will be credited. >>>> (Elad) in this case the contributors won't be credited, just the person who opened the merge PR. when you merge on ethereum is the merge commit not even an option?
+* Balint: What do we do if contributors submit PR-s directly to `ethereum/master`? >>>> (Elad) No problem at all, it would show up in our repo once we do the weekly pulls from ethereum master to our master and then to our development branch
