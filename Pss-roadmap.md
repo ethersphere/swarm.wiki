@@ -1,6 +1,6 @@
 # PSS roadmap
 
-## feature set
+## feature set for POC4
 
 Feature set for imminent development. 
 
@@ -21,6 +21,7 @@ Dependencies:
 | Paper                       |   |   |   |   |   |      |
 | incentivisation             | X |   |   |   |   |      |
 | improved sender symkey lkup |   |   |   |   |   |      |
+| javascript framework        |   |   |   |   |   |      |
 
 ## reference implementations
 
