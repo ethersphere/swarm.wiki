@@ -10,6 +10,8 @@ Dependencies:
 * `rup` = resource updates
 * `sim` = simulation framework
 
+in no particular order:
+
 | description                 |sw3|pot|kad|rup|sim|target|
 |-----------------------------|---|---|---|---|---|------|
 | mailbox                     |(X)|   |   | X |   |      |
