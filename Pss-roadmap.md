@@ -1,12 +1,5 @@
 # PSS roadmap
 
-## remaining work for POC3
-
-* successful inproc node tests
-* exhaustive handshake tests
-* comprehensive API documentation
-* tutorials
-
 ## feature set
 
 Feature set for imminent development. 
@@ -22,13 +15,12 @@ Dependencies:
 | mailbox                     |(X)|   |   | X |   |      |
 | multicast routing           |   |   | X |   |   |      |
 | multiplex topics            |   |   |   |   |   |      |
-| unencrypted messaging?      |   |   |   |   |   |      |
 | message visualization       |   |   |   |   | X |      |
 | adverse network scenario tst|   |   |   |   | X |      |
 | [PKI][1]                    |(X)|   |   |   |   |      |
 | Paper                       |   |   |   |   |   |      |
-| test nodes in cluster       |   |   |   |   |   |      |
 | incentivisation             | X |   |   |   |   |      |
+| improved sender symkey lkup |   |   |   |   |   |      |
 
 ## reference implementations
 
@@ -55,7 +47,6 @@ TODO: elaborate topics
 | certified delivery            | 
 | guaranteed delivery           |
 | aggregation                   |
-| resource updates              |
 | crash proofs                  |
 | pot db protocols              |
 
