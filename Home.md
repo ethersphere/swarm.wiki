@@ -1,4 +1,3 @@
-This is the Go Ethereum Wiki.
+The Swarm homepage is at https://swarm.ethereum.org
 
-* [Build instructions for Ethereum(Go)](https://github.com/ethereum/go-ethereum/wiki/Building-Ethereum(Go))
-* [Developing Plugins](https://github.com/ethereum/go-ethereum/wiki/Developing-Plugins)
+The Swarm documentation is at https://swarm-guide.readthedocs.io
