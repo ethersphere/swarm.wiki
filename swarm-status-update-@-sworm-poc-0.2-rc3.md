@@ -1,3 +1,10 @@
+# This page is out of date
+please see https://swarm.ethereum.org for the current Swarm homepage
+
+
+----
+
+
 
 Following up on [the initial POC 0.2 announcement](https://github.com/ethersphere/go-ethereum/wiki/sworm---swarm-poc-0.2), status update on swarm is long overdue.
 
