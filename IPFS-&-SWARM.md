@@ -1,4 +1,4 @@
-also here https://github.com/ethereum/go-ethereum/wiki/IPFS-&-SWARM 
+also here https://ethereum.stackexchange.com/questions/2138/what-is-the-difference-between-swarm-and-ipfs
 
 # SWARM -- IPFS
 
